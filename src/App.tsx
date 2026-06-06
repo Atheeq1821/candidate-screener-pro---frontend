@@ -262,6 +262,8 @@ export function App() {
               className="w-full"
               onClick={() => {
                 if (!validateCandidateForm()) return;
+                setRunId("");
+                setChat([]);
                 processMutation.mutate();
               }}
               disabled={processMutation.isPending}
@@ -279,6 +281,8 @@ export function App() {
                       variant="outline"
                       onClick={() => {
                         if (!validateCandidateForm()) return;
+                        setRunId("");
+                        setChat([]);
                         processMutation.mutate();
                       }}
                     >
